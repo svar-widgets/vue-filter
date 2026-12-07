@@ -35,21 +35,21 @@ function handleFilter({ text, value, error }) {
 
 <template>
 	<div class="demo">
-		<h4 style="margin: 20px 20px 0 20px;">Query Syntax Filtering</h4>
+		<h4 style="margin: 20px 20px 0 20px;">Filtering by query syntax</h4>
 		<div class="natural-input">
 			<FilterQuery
 				v-model:value="value"
-				placeholder="e.g., first_name: Alex or #urgent"
+				placeholder="e.g., FirstName: Alex or #urgent"
 				:fields="[...fields]"
 				:options="optionsWithTags"
 				:onchange="handleFilter"
 			/>
 			<p class="hint">Type filter conditions using query syntax. Examples:</p>
 			<ul class="examples">
-				<li>first_name: *Alex*</li>
-				<li>age: &gt;30 and country: USA</li>
+				<li>FirstName: *Alex*</li>
+				<li>Age: &gt;30 and Country: USA</li>
 				<li>#urgent or #todo</li>
-				<li>Just type free text to search all fields</li>
+				<li>Type free text to search all fields</li>
 			</ul>
 		</div>
 		<div class="layout">

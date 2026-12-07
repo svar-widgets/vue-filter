@@ -40,7 +40,7 @@ watch(() => props.filter, () => {
 <template>
 	<div :class="['wx-rule', `wx-${type}`]" :data-id="filter.id">
 		<span class="wx-filter">
-			<span class="wx-field">{{ field.label }}&nbsp;</span>
+			<span class="wx-field">{{ field.label }}</span>{{ ' ' }}
 			<template v-if="filter.includes && filter.includes.length">
 				{{ _('in') }}
 				<template v-for="(value, i) in filter.includes" :key="value">

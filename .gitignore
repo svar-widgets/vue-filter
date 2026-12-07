@@ -13,6 +13,8 @@ dist-ssr
 dist-full
 dist-demos
 *.local
+tests/test-base
+tests/test-results
 
 # Editor directories and files
 .vscode/*

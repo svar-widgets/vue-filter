@@ -1,6 +1,6 @@
 {
   "name": "@svar-ui/vue-filter",
-  "version": "2.6.2",
+  "version": "2.6.3",
   "description": "SVAR Vue Filter library",
   "productTag": "filter",
   "type": "module",
@@ -13,7 +13,10 @@
     "lint": "eslint . --report-unused-disable-directives",
     "preview": "vite preview",
     "prepare": "husky",
-    "prettier": "prettier --write ./src/ ./demos/"
+    "prettier": "prettier --write ./src/ ./demos/ ./tests/",
+    "test": "tests/run.sh",
+    "test:refs": "TARGET=svelte tests/run.sh",
+    "test:start": "vite --config tests/vite.config.js --open"
   },
   "exports": {
     ".": {
@@ -35,13 +38,13 @@
     "dist-full/index.css"
   ],
   "dependencies": {
+    "@svar-ui/filter-locales": "2.6.3",
+    "@svar-ui/filter-store": "2.6.3",
     "@svar-ui/lib-dom": "0.14.2",
-    "@svar-ui/lib-vue": "1.1.0",
-    "@svar-ui/vue-core": "2.6.2",
     "@svar-ui/lib-state": "1.10.1",
-    "@svar-ui/filter-locales": "2.6.2",
-    "@svar-ui/filter-store": "2.6.2",
-    "@svar-ui/vue-menu": "2.6.2"
+    "@svar-ui/lib-vue": "1.1.1",
+    "@svar-ui/vue-core": "2.6.3",
+    "@svar-ui/vue-menu": "2.6.3"
   },
   "peerDependencies": {
     "vue": "^3.0.0"

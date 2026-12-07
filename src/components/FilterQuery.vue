@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, watch, inject } from 'vue';
+import { ref, computed, watch, inject, onMounted } from 'vue';
 import {
 	parseSet,
 	getAutocompleteContext,
@@ -48,7 +48,7 @@ const text = ref('');
 let isInternalChange = false;
 let hasBeenSet = false;
 
-watch(value, () => {
+function syncValue() {
 	if (isInternalChange) {
 		isInternalChange = false;
 		return;
@@ -59,7 +59,9 @@ watch(value, () => {
 	}
 	text.value = idsToLabels(value.value, fieldMaps.value);
 	triggerFilter();
-});
+}
+watch(value, syncValue);
+onMounted(syncValue);
 
 const progressActive = ref(false);
 const progressKey = ref(0);

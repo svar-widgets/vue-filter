@@ -1,3 +1,10 @@
+## 2.6.3
+
+### Fixes
+
+- FilterQuery doesn't apply the initial value
+- Extra space after the field name in a filter rule
+
 ## 2.6.2
 
 ### Fixes
